@@ -24,7 +24,7 @@ export function About() {
             assign tasks, and mentor junior Developers.
           </p>
           <p>
-            At it's best, creating software or music exists where I thrive: at
+            At its best, creating software or music exists where I thrive: at
             the intersection of learning and collaboration; where I can dive
             deep into technologies, then work with people knowledgeable in other
             areas to create something greater than the sum of its parts.

@@ -18,7 +18,7 @@ export const projectsData = [
     title: "This Site",
     description: "Next.js, Tailwind CSS.",
     image: "/this-site.png",
-    siteUrl: "#",
+    siteUrl: "https://aaronmullan.com/",
     codeUrl: "https://github.com/AaronMullan/portfolio-next",
   },
 ];
