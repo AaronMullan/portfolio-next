@@ -1,6 +1,6 @@
 export const projectsData = [
   {
-    title: "Godzilla Scissors Paper",
+    title: "Godzilla Paper Scissors",
     description:
       "HTML and some vanilla Javascript for ASCII art game with artificial unintelligence.",
     image: "/godzilla.png",
