@@ -10,7 +10,7 @@ export function Footer() {
           <div className="flex space-x-8">
             <a
               href="https://github.com/AaronMullan"
-              target="blank"
+              target="_blank"
               rel="noopener noreferrer"
               className="text-green hover:text-red"
             >
@@ -30,7 +30,7 @@ export function Footer() {
             <a
               className="text-red hover:text-green rounded-sm"
               href="https://www.linkedin.com/in/aaron-mullan/"
-              target="blank"
+              target="_blank"
               rel="noopener noreferrer"
             >
               <svg
