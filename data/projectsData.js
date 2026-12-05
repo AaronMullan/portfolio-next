@@ -15,6 +15,22 @@ export const projectsData = [
     codeUrl: "https://github.com/AaronMullan/diskard",
   },
   {
+    title: "Merch Predictor",
+    description:
+      "Forecasts which tour merch will sell out, from live Square sales. Next.js, Square API.",
+    image: "/merch-predictor-forecast.png",
+    siteUrl: "https://merch-predictor.vercel.app/",
+    codeUrl: "https://github.com/AaronMullan/merch-predictor",
+  },
+  {
+    title: "Native Merchinator",
+    description:
+      "The same tour forecast in a React Native app, shareable as an image. Expo, React Native.",
+    image: "/native-merchinator.png",
+    siteUrl: "https://native-merchinator.vercel.app/",
+    codeUrl: "https://github.com/AaronMullan/native-merchinator",
+  },
+  {
     title: "This Site",
     description: "Next.js, Tailwind CSS.",
     image: "/this-site.png",
