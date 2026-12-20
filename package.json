@@ -12,7 +12,7 @@
     "node": "24.x"
   },
   "dependencies": {
-    "next": "15.2.9",
+    "next": "15.5.31",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-intersection-observer": "^9.16.0"
@@ -24,7 +24,7 @@
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "15.2.9",
+    "eslint-config-next": "15.5.31",
     "prettier": "^3.5.3",
     "prettier-plugin-tailwindcss": "^0.6.11",
     "tailwindcss": "^4",
@@ -34,5 +34,8 @@
     "plugins": [
       "prettier-plugin-tailwindcss"
     ]
+  },
+  "resolutions": {
+    "postcss": "^8.5.35"
   }
 }
